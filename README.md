@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="498" height="281" alt="Image" src="https://github.com/user-attachments/assets/8402f928-49e0-41bf-9b5c-49f7867e7dd5" />
+  <img width="498" height="277" alt="reichi-rei-sakuma" src="https://github.com/user-attachments/assets/8cb2fc77-9a98-4820-b32f-bc6d6a70664c"/>
 </p>
 <p align="center">
   · · ────── ꒰ঌ·✦·໒꒱ ────── · ·
