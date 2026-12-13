@@ -1,6 +1,7 @@
 <p align="center">
-  <img width="498" height="277" alt="reichi-rei-sakuma" src="https://github.com/user-attachments/assets/8cb2fc77-9a98-4820-b32f-bc6d6a70664c"/>
+  <img width="498" height="374" alt="ensemble-stars-enstars (3)" src="https://github.com/user-attachments/assets/5e278df1-7156-4d74-9b9c-96cdf2ccea9b" />
 </p>
+
 <p align="center">
   · · ────── ꒰ঌ·✦·໒꒱ ────── · ·
 </p>
