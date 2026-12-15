@@ -10,7 +10,7 @@
   ♡ please int! i am shy so i'll most likely not int first with people i'm not familiar with but i'm always down to chat!
 
 <p align="center">
-  ♡ i don't usually initiate convos due to being anxious
+  ♡ i don't usually initiate convos (unless we int often) due to being anxious
 
 <p align="center">
   ♡ w2i if you need anything important^^
