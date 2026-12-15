@@ -13,7 +13,7 @@
   ♡ i don't usually initiate convos (unless we int often) due to being anxious
 
 <p align="center">
-  ♡ w2i if you need anything important^^
+  ♡ w2i if you need anything^^
 
 <p align="center">
   ♡ main interests are enstars, bandori & tgcf atm!
