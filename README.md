@@ -1,6 +1,7 @@
 <p align="center">
-  <img width="498" height="374" alt="ensemble-stars-enstars (3)" src="https://github.com/user-attachments/assets/5e278df1-7156-4d74-9b9c-96cdf2ccea9b" />
+  <img width="800" height="454" alt="7bb8c59b-bc0d-435d-85f4-a526cebf3824" src="https://github.com/user-attachments/assets/fd3345c2-e10f-44cb-b8bb-0dea22db85e9" />
 </p>
+
 
 <p align="center">
   · · ────── ꒰ঌ·✦·໒꒱ ────── · ·
