@@ -8,16 +8,16 @@
 </p>
 
 <p align="center">
-  ♡ please int! i am shy so i'll most likely not int first with people i'm not familiar with but i'm always down to chat!
+  ♡ please int! due to being anxious i don't int first with people i'm not familiar with but i'm always down to chat!
 
 <p align="center">
-  ♡ i don't usually initiate convos (unless we int often) due to being anxious
+  ♡ i don't initiate convos first (unless we int often) due to being anxious
 
 <p align="center">
-  ♡ w2i if you need anything^^
+  ♡ i'm sometimes offt so w2i if you need anything^^
 
 <p align="center">
-  ♡ main interests are enstars, bandori & tgcf atm!
+  ♡ main interests are enstars, bandori & tgcf!
 
 <p align="center">
   ♡ i'm a really big multishipper so i'm fine with any ships unless it's proship/illegal
